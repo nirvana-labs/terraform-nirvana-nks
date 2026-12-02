@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.2](https://github.com/nirvana-labs/terraform-nirvana-nks/compare/v0.3.1...v0.3.2) (2026-12-02)
+
+
+### Bug Fixes
+
+* **deps:** clear Dependabot alerts in test module ([#37](https://github.com/nirvana-labs/terraform-nirvana-nks/issues/37)) ([e54aa66](https://github.com/nirvana-labs/terraform-nirvana-nks/commit/e54aa66aa927206c25a6414f019764d5283f49d3))
+
 ## [0.3.1](https://github.com/nirvana-labs/terraform-nirvana-nks/compare/v0.3.0...v0.3.1) (2026-08-04)
 
 
